@@ -7,7 +7,7 @@ import android.database.sqlite.SQLiteOpenHelper
 import com.ricardocarvalho.mylibrary.entity.BookEntity
 import com.ricardocarvalho.mylibrary.helper.DatabaseConstants
 
-class BookDatabaseHelper(context: Context) :
+/*class BookDatabaseHelper(context: Context) :
     SQLiteOpenHelper(context, DATABASE_NAME, null, DATABASE_VERSION){
 
     override fun onCreate(db: SQLiteDatabase) {
@@ -72,4 +72,4 @@ class BookDatabaseHelper(context: Context) :
             BookEntity(20, "Os Miseráveis", "Victor Hugo", false, "Romance")
         )
     }
-}
+}*/
